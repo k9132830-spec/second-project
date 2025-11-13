@@ -1,0 +1,783 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+body{
+    width:100%;
+    height: 100%;
+}
+.box1{
+    width: 100%;
+    height: 500px;
+   background: url(images/manufacturing\ image.jpg) ;
+   background-position: center;
+   background-size: cover;
+   background-repeat: no-repeat;
+
+}
+.header {
+  height: 70.5px;
+  width: 100%;
+  background-color: rgb(177, 216, 240);
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+
+
+}
+
+.nav-menu {
+  width: 50%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+}
+
+.nav-menu li {
+  list-style: none;
+}
+
+.nav-menu li a:hover {
+  /* color: white; */
+  background: linear-gradient(to right, rgb(15, 100, 133), lightblue);
+  border-radius: 10px;
+
+
+
+}
+
+
+
+.nav-menu li a {
+
+  text-decoration: none;
+  font-size: 20px;
+
+  font-weight: 500;
+  padding: 5px 10px;
+
+}
+
+.nav-button {
+  width: 20%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.nav-button .apointment {
+  padding-left: 1rem;
+  padding-right: 1rem;
+  font-size: 17px;
+  background: linear-gradient(to right, rgb(15, 100, 133), lightblue);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  height: 45px;
+  width: 200px;
+}
+
+.nav-button .apointment:hover {
+  background: linear-gradient(to right, lightblue, white);
+  color: rgb(79, 171, 218);
+  /* border-color: aquamarine; */
+}
+
+
+
+.logoimg {
+  width: 200px;
+}
+
+.logo {
+  width: 20%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+ 
+}
+
+.btn {
+  width: 231px;
+  height: 58px;
+  margin-top: -1rem;
+  border-radius: 5px;
+  background-color: #fff;
+  color: #002278;
+  word-spacing: 5px;
+  font-size: 18px;
+  font-family: "Work Sans" sans-serif;
+  border: none;
+  cursor: pointer;
+}
+
+.btn:hover {
+  color: white;
+}
+
+a {
+  text-decoration: none;
+  color: white;
+  font-size: 20px;
+
+}
+.manufacturediv{
+  width: 600px;
+  height: 300px;
+   margin-top: 10rem; 
+}
+.manufactureheading{
+  width: 100%;
+  text-align: center;
+  font-size: 40px;
+  font-family: "open sans" sans-serif;
+  font-weight: 600;
+  color: rgb(41, 41, 194);
+  letter-spacing: 1px;
+}
+.manufacturepara{
+  font-size: 20px;
+  width:500px;
+  text-align: center;
+  margin-left: 3rem;
+  color: rgb(73, 73, 180);
+}
+
+/* ////////////////////////////////////////// */
+.manufacturesec2{
+  width: 100%;
+  height: 400px;
+  background-color: aliceblue;
+  display: flex;
+  justify-content: space-evenly;
+
+}
+.manufacture1{
+  width: 100%;
+  height: 300px;
+  /* background-color: red; */
+  display: flex;
+  justify-content: space-evenly;
+  margin-top: 3rem;
+}
+.manufacture01{
+  width: 100%;
+  height: 300px;
+  
+
+}
+.manufacture02{
+  width: 100%;
+  height: 300px;
+ 
+
+}
+.menuimg{
+  width: 300px;
+  height: 300px;
+  margin-left: 1rem;
+}
+.manufacture2{
+  width: 100%;
+  height:300px;
+  /* background-color: rgb(22, 112, 112); */
+  margin-top: 3rem;
+  padding: 3rem;
+}
+.manuabout{
+  width: 300px;
+  height: 600px;
+  text-align: center;
+  font-size: 20px;
+  color: #3665db;
+ margin-left: 4rem;
+
+
+}
+ /* ////////////////////////////////////////////////////////////// */
+ .heading1{
+    width: 100%;
+    text-align: center;
+    font-size: 38px;
+    font-weight: 600;
+    padding-top: 3rem;
+    color: black;
+    font-family: "Railway"sans-serif;
+ }
+ .section02{
+    width: 100%;
+    margin-bottom: -18rem;
+    /* background-color: red; */
+ }
+ .sectiontwo{
+    width: 100%;
+    height: 400px;
+    margin-top: 1rem;
+   
+   
+ }
+ .card1{
+  width:100%;
+  height: 300px;
+  display: flex;
+    justify-content: space-evenly;
+    padding: 1rem;
+    
+ /* background-color: red;  */
+   
+
+ }
+ 
+ /* ////////////////images cards */
+ .cardabouts{
+  backdrop-filter: blur(10px);
+  font-size: 22px;
+  width: 100%;
+  height: 50px;
+  margin-top: 14rem;
+  text-align: center; 
+  /* width: 150px; */
+  
+  /* margin-top: 8rem;
+  margin-left: 2rem;
+  padding-left: 10px;
+  padding-top: 5px; */
+ }
+ .cards01{
+  background: url(images/medicine-capsules-global-health-with-geometric-pattern-digital-remix.jpg)no-repeat;
+  background-size: cover;
+  background-position: center;
+  width: 200px;
+  height: 250px;
+  border-radius: 5px;
+  
+ }
+ .cards02{
+  background: url(images/pharma-company-template-product-patient.jpg)no-repeat;
+  background-size: cover;
+  background-position: center;
+  width: 200px;
+  height: 250px;
+  border-radius: 5px;
+  
+ }
+ .cards3{
+  background: url(images/manufacturing\ image.jpg)no-repeat;
+  background-size: cover;
+  background-position: center;
+  width: 200px;
+  height: 250px;
+  border-radius: 5px;
+
+ }
+ .cards4{
+  background: url(images/manufacturing_3.jpg)no-repeat;
+  background-size: cover;
+  background-position: start;
+  width: 200px;
+  height: 250px;
+  border-radius: 5px;
+
+ }
+ .cards5{
+  background: url(images/manufacture\ 1.jpg)no-repeat;
+  background-size: cover;
+  background-position: center;
+  width: 200px;
+  height: 250px;
+  border-radius: 5px;
+
+ }
+ .cards6{
+  background: url(images/rejuvenating-facial-treatment.jpg)no-repeat;
+  background-size: cover;
+  background-position: center;
+  width: 200px;
+  height: 150px;
+  border-radius: 5px;
+
+ }
+ .cards7{
+  background: url(images/young-doctor-getting-ready-work.jpg)no-repeat;
+  background-size: cover;
+  background-position: center;
+  width: 200px;
+  height: 150px;
+  border-radius: 5px;
+  
+
+ }
+ .cards8{
+  background: url(images/neurological-doctor-cheking-eeg-headset-explaining-patient-diagnosis-disease-treatment-nervous-system-scientist-researcher-analysing-brain-scan-tomography-monitor-lab.jpg)no-repeat;
+  background-size: cover;
+  background-position: center;
+  width: 200px;
+  height: 150px;
+  border-radius: 5px;
+
+ }
+ .cards9{
+  background: url(images/different-doctors-doing-surgical-procedure-patient.jpg)no-repeat;
+  background-size: cover;
+  background-position: center;
+  width: 200px;
+  height: 150px;
+  border-radius: 5px;
+ 
+
+
+ }
+ .cards10{
+  background: url(images/young-female-patient-visiting-dentist-office.jpg)no-repeat;
+  background-size: cover;
+  background-position: center;
+  width: 200px;
+  height: 150px;
+  border-radius: 5px;
+ 
+
+ }
+
+ .servicesdiv1{
+    width: 400px;
+    height: 240px;
+    /* background-color: blueviolet; */
+    font-size: 20px;
+    text-align: center;
+    border: 2px solid rgb(94, 94, 207);
+    border-radius: 10px;
+ }
+ .servicesdiv2{
+    width: 400px;
+    height: 240px;
+    /* background-color: brown; */
+    font-size: 20px;
+    text-align: center;
+    border-radius: 10px;
+    border: 2px solid rgb(94, 94, 207);
+ }
+ .div1{
+    /* border: .5px solid grey; */
+    border:none;
+ }
+ .div1:hover{
+    background: linear-gradient(to right,rgb(15, 100, 133) , rgb(15, 100, 133));
+    color: white;
+
+ }
+ .servicebtn03{
+    width: 100%;
+    text-align: center;
+    padding-left: 35rem;
+    cursor: pointer;
+    /* border: 2px solid black;
+    background-color: red; */
+ }
+ .button03:hover{
+  background: linear-gradient(to right,rgb(3, 36, 49) , lightblue);;
+  color: black;
+ }
+ .button03{
+    width: 200px;
+    height: 40px;
+    color: white;
+    border-radius: 4px;
+    font-size: 25px;
+    padding-top: 5px;
+    background: linear-gradient(to right,rgb(15, 100, 133) , lightblue);
+    
+ }
+ /* ///////////////////////////section3//////////// */
+ .box03{
+    width: 100%;
+    height: 600px;
+    background: linear-gradient(to right,rgb(15, 100, 133) ,rgb(15, 100, 133)   );
+    padding: 4rem;
+ }
+ .heading03{
+    width: 100%;
+    text-align: center;
+    font-size: 38px;
+    font-weight: 600px;
+    color: white;
+ }
+ .departmentsection{
+    width: 100%;
+    height: 500px;
+    display: flex;
+    justify-content: space-evenly;
+    padding-top: 3rem;
+    gap: 1rem;
+    
+ }
+ .department1{
+    height: 500px;
+    width: 400px;
+    /* box-shadow: 5px 5px 10px 2px rgba(0, 0, 0, 0.5); */
+ }
+ .department2{
+    height: 500px;
+    width: 400px;
+    
+    /* box-shadow: 5px 5px 10px 2px rgba(0, 0, 0, 0.5); */
+    /* background-color: red; */
+
+ }
+ .department3{
+    height: 500px;
+    width: 400px;
+    /* box-shadow: 5px 5px 10px 2px rgba(0, 0, 0, 0.5); */
+    
+ }.department01{
+  box-shadow: 1px 1px 1px 1px white ;
+  border-radius: 5px;
+  padding: 15px 15px;
+  width: 300px;
+  height: 190px;
+  
+ }
+ 
+.heading001{
+    font-size: 20px;
+    color:white;
+    text-align: center;
+    padding-top: 1rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+.paragraph1{
+    padding-top: 1rem;
+    font-size: 14px;
+    color:white;
+    font-family: sans-serif;
+    font-weight: 100;
+    
+}
+.department01:hover{
+  background-color: rgb(217, 172, 159);
+
+}
+
+
+ /* /* ////////////////////////////////////////Doctors divv */
+.doctors{
+    width: 100%;
+    text-align: center;
+    font-size: 30px;
+    font-weight: 600;
+    padding-top: 1rem;
+}
+.ourdoctors{
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+    padding: 3rem;
+    height: 450px;
+    overflow: hidden;
+    /* gap: 1rem; */
+    
+
+}
+.doctor1{
+    width: 270px;
+    height: 300px;
+    /* background-color: red;
+    border: 2px solid black; */
+    background: url(images/pharma-company-template-products-section-img.jpg)no-repeat;
+    background-size: cover;
+    border-radius: 10px;
+    transition: transform 0.3s ease-in-out;
+    
+}
+.doctor1:hover{
+    transform: scale(1.1);
+}
+.doctor2{
+    width: 270px;
+    height: 300px;
+    /* background-color: rgb(142, 97, 97);
+    border: 2px solid black; */
+    background: url(images/news-1.png.webp)no-repeat;
+    background-size: cover;
+    border-radius: 10px;
+    transition: transform 0.3s ease-in-out;
+    
+}
+.doctor2:hover{
+    transform: scale(1.1);
+}
+.doctor3{
+    width: 270px;
+    height: 300px;
+    /* background-color: rgb(25, 15, 107);
+    border: 2px solid black; */
+    background: url(images/news-2.png.webp)no-repeat;
+    background-size: cover;
+    border-radius: 10px;
+    transition: transform 0.3s ease-in-out;
+    
+}
+.doctor3:hover{
+    transform: scale(1.1);
+}
+.doctor4{
+    width: 270px;
+    height: 300px;
+    /* background-color: rgb(10, 179, 15);
+    border: 2px solid black; */
+    background: url(images/medicine-capsules-global-health-with-geometric-pattern-digital-remix.jpg)no-repeat;
+    background-size: cover;
+    border-radius: 20px;
+    transition: transform 0.3s ease-in-out;
+    
+}
+.doctor4:hover{
+    transform: scale(1.1);
+}
+.doctorabout{
+    width: 200px;
+    backdrop-filter: blur(10px);
+    margin-top: 18rem;
+   
+    margin-left: 2rem;
+    font-size: 19px;
+}
+.section5{
+     width: 100%;
+     height: 550px;
+     display: flex;
+     justify-content: space-evenly;
+     padding: 2rem;
+}
+.newsdiv{
+    width: 100%;
+    height: 500px;
+    /* background-color: brown;
+    border: 2px solid black; */
+    padding: 2rem;
+}
+.newsimg{
+    width: 100%;
+    height: 250px;
+}
+.newsletter{
+    width: 100%;
+   height: 350px;
+   background: url(images/medication-time-with-copy-space.jpg)no-repeat;
+   background-position: top;
+   background-size: cover;
+    background-attachment: fixed; 
+   margin-top: 2rem;
+   margin-bottom: 2rem;
+  }
+  .complexheading{
+        width:800px;
+        height: 100px;
+        text-align: center;
+        font-size: 55px;
+        font-family: "open sans"sans-serif;
+        font-weight: 700;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color:white;
+        
+  }
+  .complexpara{
+    width: 700px;
+    height: 200px;
+    color: white;
+    font-size: 25px;
+    margin-left: 4rem;
+  }
+ 
+  
+  .emailbtn01{
+    width: 100%;
+    text-align: center;
+    margin-top: 1rem;
+  }
+  .footer-contact {
+    background-image: url('images/footer.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    width: 100%;
+    justify-content: space-evenly;
+    padding-top: 2rem;
+    height: 350px;
+   
+  }
+  
+  .flogo01{
+    width: 160px;
+    height: 60px;
+    padding-left: 2rem;
+    padding-top: 1rem;
+  }
+  .flogo{
+    width: 100%;
+    height: 280px;
+    /* background-color: rgb(143, 113, 75); */
+  }
+  .fcontact{
+    width: 100%;
+    height: 280px;
+    /* background-color: rgb(120, 143, 180); */
+    
+  }
+  .fusefullink{
+    width: 100%;
+    height: 280px;
+    /* background-color: rgb(143, 113, 75); */
+  }
+  
+  .fsubject{
+    font-size: 20px;
+  }
+  .fvalue{
+    font-size: 20px;
+  }
+  .fdivs{
+    display: flex;
+    justify-content: space-evenly;
+    padding-top: 4rem;
+  }
+  .f01{
+    font-size: 20px;
+  }
+  .f02{
+    font-size: 20px;
+  }
+  /* ////////////////////MEDIA QUERY FOR RESPONSIVE//////////////////// */
+  @media(max-width:800px){
+    .nav-menu{
+      display: none;
+    }
+    
+   .headerbutton{
+        display: none;
+    
+
+   } 
+   .servicebtn03{
+   display:none;
+   }
+   .departmentsection{
+    flex-wrap: wrap;
+   
+   }
+   .box03{
+    height: 1300px;
+    margin-top: -5rem;
+   }
+   .manufacturesec2{
+    height: 600px;
+   }
+   .manufacture1{
+    flex-wrap: wrap;
+    
+   }
+   .manufacture01{
+    width: 200px;
+    height: 200px;
+   }
+   .manufacture02{
+    margin-top: 2rem;
+    width: 200px;
+    height: 200px;
+   }
+   .menuimg{
+    width: 200px;
+    height: 200px;
+    
+   }
+   .manuabout{
+    margin-top: 5rem;
+    
+   }
+   .card1{
+    gap: 3rem;
+   }
+   .sectiontwo{
+    height: 900px;
+   }
+   .department1{
+    height: 500px;
+    padding-left: 2rem;
+   }
+   .department2{
+    height: 500px;
+    padding-left: 2rem;
+    margin-top: 1rem;
+    display: none;
+   }
+   .department3{
+    margin-top: 2rem;
+    height: 500px;
+    padding-left: 2rem;
+   }
+   
+   .department01{
+    width: 300px;
+    height: 250px;
+   }
+   .ourdoctors{
+    flex-wrap: wrap;
+    height: 800px;
+   }
+   .section5{
+    flex-wrap: wrap;
+    height: 1500px;
+    padding-top: -4rem;
+
+   }
+   .newsimg{
+    width: 200px;
+    height: 200px;
+   }
+   .newsdiv{
+    height:300px;
+    
+    
+   }
+   .inputemail{
+    width: 330px;
+   
+   }
+   .footer-contact{
+    height:400px;
+    /* flex-wrap: wrap; */
+   }
+   .flogo{
+    width: 300px;
+    height: 300px;
+    padding-left: -4rem;
+   }
+   .fusefullink{
+    width: 300px;
+    height: 300px;
+    padding-left: -4rem;
+   }
+   .fpara{
+    display:none;
+   }
+   .section02{
+    height:1100px;
+   }
+   .card1{
+    flex-wrap: wrap;
+    height: 470px;
+   }
+   .card2{
+    flex-wrap: wrap;
+    height: 470px;
+   }
+   
+  }
